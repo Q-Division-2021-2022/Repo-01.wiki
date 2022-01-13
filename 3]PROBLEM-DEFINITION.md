@@ -20,10 +20,10 @@
 
 # 1.1 IDENTIFYING CLIENT'S OBJECTIVES
 
-1.The machine has to be semi automatic.
-
-2.The machine has to be Portable.
-
+|SL.NO|OBJECTIVES|
+|-----|----------|
+|1.|The machine has to be semi automatic.|
+|2.|The machine has to be Portable.|
 3.The machine should have a choice of two designs.
 
 4.The machine should be user friendly.
