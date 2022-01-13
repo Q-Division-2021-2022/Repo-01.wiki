@@ -43,6 +43,6 @@ IDENTIFYING CLIENTS CONSTRAINS
  |5.|     The machine should be light weight 
 
 # PROBLEM DEFINITION 1.2 
-The cost of the machine is 3000 the size of the machine should be 1ft*1ft and the size of the rangoli design should be 1ft*1ft . the machine should be light weight and should be delivered within 3 months
+Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be light weight and should be delivered within 3 months
 
 
