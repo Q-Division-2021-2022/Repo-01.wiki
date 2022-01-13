@@ -6,7 +6,7 @@
 |3|Do you need a multi colour rangoli or plane white?|Both|Function|
 |4|How do you want the machine to operate?|Semi Automatic|Objective|
 |5|Should the machine be fixed or portable?|Portable|Objective|
-|6|What should be the size of the machine?|1ft*1ft*1ft|Constraint|
+|6|What should be the size of the machine?|1ftx1ftx1ft|Constraint|
 |7|Do you need indication once the rangoli gets over in container?|Yes|Function|
 |8|Do you need the indication when the design is completed?|yes|Function|
 |9|Should the machine do multiple designs or a single design?|Choice of 2 designs|Objective|
