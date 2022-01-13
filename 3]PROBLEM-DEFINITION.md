@@ -44,5 +44,15 @@ IDENTIFYING CLIENTS CONSTRAINS
 
 # PROBLEM DEFINITION 1.2 
 Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be light weight and should be delivered within 3 months
+# IDENTIFYING CLINT'S FUNCTIONS             
+|SL.NO|FUNCTIONS|
+|-----|---------|
+|1|Rangoli should be both dessined and plane white
+|2|The machine should indicate when Rangoli is over in container
+|3|machine should indicate when design is completed
+|4|machine shound have choice of two designs
 
-# IDENTIFYING CLINT'S FUNCTIONS           
+# PROBLEM DEFINITION 1.3
+
+Build a Rangoli bot which should indicate when Rangoli is over in container and design is completed rongoli should be both designed and plane white and machine shound have choce of two designs
+   
