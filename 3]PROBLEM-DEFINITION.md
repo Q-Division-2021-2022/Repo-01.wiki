@@ -37,3 +37,5 @@
 Design a semi automatic Rangoli bot that is Portable, user friendly and Aesthetically pleasing.The bot should have a choice of two designs and should be able to do filled rangoli design. 
 
 
+
+
