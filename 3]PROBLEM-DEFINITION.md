@@ -17,3 +17,18 @@
 |14|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
 |15|What other features would you expect?|choice of two designs|Function|	
  
+
+# 1.1 IDENTIFYING CLIENTS OBJECTIVES
+
+1.The machine has to be semi automatic.
+2.The machine has to be Portable.
+3.The machine should have a choice of two designs.
+4.The machine should be user friendly.
+5.The machine should be Aesthetically pleasing.
+6.The machine should be able to do filled rangoli design.
+
+# PROBLEM DEFINITION 1.1
+
+Design a semi automatic Rangoli bot that is Portable, user friendly and Aesthetically pleasing.The bot should have a choice of two designs and should be able to do filled rangoli design. 
+
+
