@@ -18,7 +18,7 @@
 |15|What other features would you expect?|choice of two designs|Function|	
  
 
-# 1.1 IDENTIFYING CLIENTS OBJECTIVES
+# 1.1 IDENTIFYING CLIENT'S OBJECTIVES
 
 1.The machine has to be semi automatic.
 
