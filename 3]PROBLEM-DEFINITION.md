@@ -47,12 +47,12 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 # IDENTIFYING CLIENT'S FUNCTIONS             
 |SL.NO|FUNCTIONS|
 |-----|---------|
-|1|Rangoli should be both dessined and plane white
+|1|Rangoli should be both designed and plane white
 |2|The machine should indicate when Rangoli is over in container
-|3|machine should indicate when design is completed
-|4|machine shound have choice of two designs
+|3|Machine should indicate when design is completed
+|4|Machine should have choice of two designs
 
 # PROBLEM DEFINITION 1.3
 
-Build a Rangoli bot which should indicate when Rangoli is over in container and design is completed rongoli should be both designed and plane white and machine shound have choce of two designs
+Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white patter should have choice of two designs and has to indicate when the design is complete
    
