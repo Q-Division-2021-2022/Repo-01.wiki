@@ -54,5 +54,5 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 
 # PROBLEM DEFINITION 1.3
 
-Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white patter should have choice of two designs and has to indicate when the design is complete
+Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white pattern should have choice of two designs and has to indicate when the design is complete
    
