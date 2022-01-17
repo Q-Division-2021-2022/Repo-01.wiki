@@ -22,8 +22,9 @@
 ## MORPHOLOGICAL CHART
 
 |Subfunctions|Means 1|Means 2|Means 3|Means 4|
-|------------|-------|-------|-------|-------|				
+|------------|-------|-------|-------|-------|			
 |Indication when rangoli gets over|LED|Music|Beep|LCD Screen|
+![](https://m.media-amazon.com/images/I/51WCKPn1JyL.jpg)
 |Draw rangoli 	Stensils|Bottle with a hole|Cones|Marble rangoli fillers|
 |Detect obstacle|Ultrasonic Sensor|Infrared Sensor|LIDAR|Red Alarm|
 |Move the bot|Roller|Wheels|Chain| 	
