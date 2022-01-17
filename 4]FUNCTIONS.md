@@ -28,9 +28,11 @@
 |Draw rangoli |Stensils|Bottle with a hole|Cones|Marble rangoli fillers|
 |Pics|![](https://m.media-amazon.com/images/I/81R+eChJi2L._AC_SX466_.jpg)|![](https://manoa.hawaii.edu/sealearning/sites/default/files/styles/third-page-width/public/aquaponics%20hole%20in%20cap_0.jpg?itok=OJp4E5C_)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpIBEnBmdY5mT_NxWMr7LSQioW-icsBk_vgQ&usqp=CAU)|![](https://images-eu.ssl-images-amazon.com/images/I/41Ny8FplY1L._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_SCLZZZZZZZ_FMpng_BG255%2C255%2C255.jpg)|
 |Detect obstacle|Ultrasonic Sensor|Infrared Sensor|LIDAR|Red Alarm|
-|Pics|![](https://www.bananarobotics.com/shop/image/cache/data/sku/BR/0/1/0/0/2/BR010020-HC-SR04-Ultrasonic-Distance-Sensor-Module/HC-SR04-Ultrasonic-Distance-Sensor-Module-600x600.png)|![](https://5.imimg.com/data5/QH/MZ/FF/SELLER-43948449/ir-infrared-obstacle-avoidance-sensor-module-for-arduino-500x500.jpg)|
-|Move the bot|Roller|Wheels|Chain| 	
+|Pics|![](https://www.bananarobotics.com/shop/image/cache/data/sku/BR/0/1/0/0/2/BR010020-HC-SR04-Ultrasonic-Distance-Sensor-Module/HC-SR04-Ultrasonic-Distance-Sensor-Module-600x600.png)|![](https://5.imimg.com/data5/QH/MZ/FF/SELLER-43948449/ir-infrared-obstacle-avoidance-sensor-module-for-arduino-500x500.jpg)|![](https://cdn.sparkfun.com/r/500-500/assets/parts/1/2/7/4/2/14588-TFMini_-_Micro_Infrared_Module-04.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGFSk1qxCzOfeDp-sqfmhUcuZj0D1wP--8oA&usqp=CAU)|
+|Move the bot|Roller|Wheels|Chain| 
+|Pics|![](https://www.rulmeca.com/euronet/contenuti/image/thumb/GUIDE-ROLLERS-thumb01.jpg)|![](https://rukminim1.flixcart.com/image/416/416/kgl5ua80/electronic-hobby-kit/8/u/z/2-pices-bio-yellow-wheel-for-making-small-robot-elbotics-original-imafwrrcxup8zhbg.jpeg?q=70)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2GYNmvw4X3zlhw5NBRLe_f3MlcxG-Gq3A7lotuEWt5ONMV0UcpSE4MKTybKAEQz_qu0I&usqp=CAU)|	
 |Place a container to store rangoli|Plastic Box|Oil Paper box|Rangoli pen|Funnel| 
+|Pics|![](https://5.imimg.com/data5/SELLER/Default/2020/9/IS/YG/ZX/24944459/vibrant-6-colour-rangoli-powder-200-gm-each-with-transparent-storage-box-500x500.png)|![](https://www.sinceyoungpackage.com/wp-content/uploads/oil-proof-kraft-paper-tray-wholesale04.jpg)|![](https://5.imimg.com/data5/SELLER/Default/2021/1/AC/QJ/GZ/24420519/rangoli-pen-multi-5-500x500.jpeg)|![](https://i.ytimg.com/vi/jnD8OXMlQA0/maxresdefault.jpg)|
 						
 						
 						
