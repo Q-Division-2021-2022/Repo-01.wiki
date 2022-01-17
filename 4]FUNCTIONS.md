@@ -17,4 +17,4 @@
 |13|	|Detect the obstacle|
 
 ## FUNCTION TREE
-		
+		![](file:///Users/yatishkatagar/Desktop/rangoli-bot/Repo-01/ft.png)
