@@ -32,7 +32,7 @@
 |Move the bot|Roller|Wheels|Chain| 
 |Pics|![](https://www.rulmeca.com/euronet/contenuti/image/thumb/GUIDE-ROLLERS-thumb01.jpg)|![](https://rukminim1.flixcart.com/image/416/416/kgl5ua80/electronic-hobby-kit/8/u/z/2-pices-bio-yellow-wheel-for-making-small-robot-elbotics-original-imafwrrcxup8zhbg.jpeg?q=70)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2GYNmvw4X3zlhw5NBRLe_f3MlcxG-Gq3A7lotuEWt5ONMV0UcpSE4MKTybKAEQz_qu0I&usqp=CAU)|	
 |Place a container to store rangoli|Plastic Box|Oil Paper box|Rangoli pen|Funnel| 
-|Pics|![](https://5.imimg.com/data5/SELLER/Default/2020/9/IS/YG/ZX/24944459/vibrant-6-colour-rangoli-powder-200-gm-each-with-transparent-storage-box-500x500.png)|![](https://www.sinceyoungpackage.com/wp-content/uploads/oil-proof-kraft-paper-tray-wholesale04.jpg)|![](https://5.imimg.com/data5/SELLER/Default/2021/1/AC/QJ/GZ/24420519/rangoli-pen-multi-5-500x500.jpeg)|![](https://i.ytimg.com/vi/jnD8OXMlQA0/maxresdefault.jpg)|
+|Pics|![](https://5.imimg.com/data5/SELLER/Default/2020/9/IS/YG/ZX/24944459/vibrant-6-colour-rangoli-powder-200-gm-each-with-transparent-storage-box-500x500.png)|![](https://www.sinceyoungpackage.com/wp-content/uploads/oil-proof-kraft-paper-tray-wholesale04.jpg)|![](https://5.imimg.com/data5/SELLER/Default/2021/1/AC/QJ/GZ/24420519/rangoli-pen-multi-5-500x500.jpeg)|![](https://rukminim1.flixcart.com/image/416/416/kazor680/funnel/g/g/y/funnel-2-fidi-original-imafsgyt7ptkhbbg.jpeg?q=70)|
 						
 						
 						
