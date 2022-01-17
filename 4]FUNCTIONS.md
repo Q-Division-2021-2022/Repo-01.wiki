@@ -24,7 +24,7 @@
 |Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |------------|-------|-------|-------|-------|			
 |Indication when rangoli gets over|LED|Music|Beep|LCD Screen|
- |Pics|![](https://m.media-amazon.com/images/I/51WCKPn1JyL.jpg)|
+ |Pics|![](https://m.media-amazon.com/images/I/51WCKPn1JyL.jpg)|![](https://yt3.ggpht.com/jDNqXA_oVtceDYJVGbIGQTORj0iy38ycJ88R619zwiH9RFKXxPsTqu9y54ZksPzungtRkl5a=s900-c-k-c0x00ffffff-no-rj)
 |Draw rangoli 	Stensils|Bottle with a hole|Cones|Marble rangoli fillers|
 |Detect obstacle|Ultrasonic Sensor|Infrared Sensor|LIDAR|Red Alarm|
 |Move the bot|Roller|Wheels|Chain| 	
