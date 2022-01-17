@@ -1,0 +1,18 @@
+### FUNCTIONS IN USER PERSPECTIVE OF USER AND DESIGNER
+
+|SL NO.|USER PERSPECTIVE|DESIGNER PERSPECTIVE|
+|------|----------------|--------------------|
+|1|Make a rangoli Design|Place a container to store the rangoli powder|
+|2| Indication when rangoli gets over in the container |Place a sensor when rangoli gets over|
+|3|Machine should have a choice of two designs| Move the bot|
+|4|Indication when the design is completed|Pour the rangoli in appropriate quantity|
+|5|	|Place the holder|
+|6|	|Move the bot to the right| 
+|7|	|Move the bot to the left|
+|8|	|Move the bot backwards|
+|9|	|Move the bot to the front|
+|10|	|Check the availabilty of colour|
+|11|	|Check the availabilty of rangoli|
+|12|	|Refill the colour|
+|13|	|Detect the obstacle|
+		
