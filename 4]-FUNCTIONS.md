@@ -1,4 +1,4 @@
-### FUNCTIONS IN USER PERSPECTIVE OF USER AND DESIGNER
+# FUNCTION IN PERSPECTIVE OF USER AND DESIGNER
 
 |SL NO.|USER PERSPECTIVE|DESIGNER PERSPECTIVE|
 |------|----------------|--------------------|
@@ -16,6 +16,5 @@
 |12|	|Refill the colour|
 |13|	|Detect the obstacle|
 
-### FUNCTION TREE
-
+## FUNCTION TREE
 		
