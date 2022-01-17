@@ -20,3 +20,15 @@
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/ft.png)
 
 ## MORPHOLOGICAL CHART
+
+|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|------------|-------|-------|-------|-------|				
+|Indication when rangoli gets over|LED|Music|Beep|LCD Screen|
+|Draw rangoli 	Stensils|Bottle with a hole|Cones|Marble rangoli fillers|
+|Detect obstacle|Ultrasonic Sensor|Infrared Sensor|LIDAR|Red Alarm|
+|Move the bot|Roller|Wheels|Chain| 	
+|Place a container to store rangoli|Plastic Box|Oil Paper box|Rangoli pen|Funnel| 
+						
+						
+						
+						
