@@ -15,4 +15,7 @@
 |11|	|Check the availabilty of rangoli|
 |12|	|Refill the colour|
 |13|	|Detect the obstacle|
+
+### FUNCTION TREE
+
 		
