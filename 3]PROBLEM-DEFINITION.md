@@ -34,8 +34,8 @@
 Design a semi automatic Rangoli bot that is Portable, user friendly and Aesthetically pleasing.The bot should have a choice of two designs and should be able to do filled rangoli design. 
 
 # 1.2 IDENTIFYING CLIENTS CONSTRAINTS 
- |SL.NO|CONSTRAINS|
- |-----|----------|
+ |SL.NO|CONSTRAINTS|
+ |-----|-----------|
  |1.|    The budget limit of the machine is 3000
  |2.|     The size of the machine is 1ft*1ft 
  |3.|     The size of the rangoli design is 1ftx1ftx1ft
