@@ -1,5 +1,6 @@
-# Need Statement:
-# Problem Definition
+# NEED STATEMENT: "UK gruha seva"is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor
+
+Problem Definition
 |SL No.|QUESTIONS|ANSWERS|OBJECTIVES/CONSTRAINTS/FUNCTIONS|
 |------|---------|-------|--------------------------------|
 |1|What is your budget limit?|Rs 3000|Constraint|
