@@ -35,6 +35,8 @@
 |Place a container to store rangoli|Plastic Box|Oil Paper box|Rangoli pen|Plastic bottle|
 |Pics|![](https://5.imimg.com/data5/SELLER/Default/2020/9/IS/YG/ZX/24944459/vibrant-6-colour-rangoli-powder-200-gm-each-with-transparent-storage-box-500x500.png)|![](https://www.sinceyoungpackage.com/wp-content/uploads/oil-proof-kraft-paper-tray-wholesale04.jpg)|![](https://5.imimg.com/data5/SELLER/Default/2021/1/AC/QJ/GZ/24420519/rangoli-pen-multi-5-500x500.jpeg)|![](https://m.media-amazon.com/images/I/7120lE1T5iL._SL1500_.jpg)
 
+## Generated Concepts:
+
 DESIGN 1 
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/IMG-20220122-WA0001.jpg)
 
