@@ -38,6 +38,8 @@
 DESIGN 1
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/IMG-20220122-WA0001.jpg)
 
+DESIGN 2
+
 
 
 						
