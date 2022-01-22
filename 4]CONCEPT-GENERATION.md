@@ -1,4 +1,4 @@
-# ESTABLISHING FUNCTIONS
+ FUNCTIONS
 ## FUNCTION IN PERSPECTIVE OF USER AND DESIGNER
 
 |SL NO.|USER PERSPECTIVE|DESIGNER PERSPECTIVE|
@@ -41,7 +41,8 @@ DESIGN 1
 DESIGN 2
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/IMG-20220122-WA0002.jpg)
 
-d3
+Design 3
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/WhatsApp%20Image%202022-01-22%20at%201.56.40%20AM%20(1).jpeg)
 
 
 						
