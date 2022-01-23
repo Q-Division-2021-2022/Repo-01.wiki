@@ -18,7 +18,23 @@
 |Score(-)|0|-22|0|-22|-29|
 |Total|34|-4|0|-2|-17|
 
-## 5.1 JUSTIFICATION FOR THE GIVEN SCORE
+## 5.1 JUSTIFICATION FOR THE GIVEN SCORE:
+
+|Design No.|Objective|Score Allocated|Justification for the Score|
+|----------|---------|---------------|---------------------------|
+|1|Safety|plus|	It is moderately safe to use|
+| |Ease of Use|minus minus|It involves complex programming| 
+| |Portability|minus|as the bot becomes heavy it is difficult to carry|
+| |Use of Standard Parts|plus|It uses many standard items like arduino and two stepper motors|
+| |Cost	plus plus 	it requires the use of expensive items
+|2|Safety	DATUM	This was used as datum
+	Ease of Use	DATUM	This was used as datum
+	Portability	DATUM	This was used as datum
+	Use of Standard Parts	DATUM 	This was used as datum
+	Cost	DATUM	This was used as datum
+	Portability	plus plus 	wheels are used hence it is portable 
+	Use of Standard Parts	plus	as sensors are used 
+	Cost	minus	As more sensors and materials are required it costs more
 ## SELECTED DESIGN
 ## PRODUCT ARCHITECTURE
 ## FUNCTION CLUSTERING
