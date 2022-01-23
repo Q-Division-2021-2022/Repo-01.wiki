@@ -1,5 +1,5 @@
 ### NEED STATEMENT: "UK gruha seva"is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor.
-## QUESTION AND ANSWERS
+## 3.1 QUESTION AND ANSWERS:
 |SL No.|QUESTIONS|ANSWERS|OBJECTIVES/CONSTRAINTS/FUNCTIONS|
 |------|---------|-------|--------------------------------|
 |1|What is your budget limit?|Rs 3000|Constraint|
@@ -14,10 +14,14 @@
 |10|Do you have any limitations on weight of the machine?|Lightweight|Constraint|
 |11|What should be the delivery time ?|3 months|Constraint|
 |12|Should it be user friendly?|Userfriendly|Objective|
-|13|How do you want the machine to look ?|Asthetical pleasing|Objective|
+|13|How do you want the machine to look?|Asthetical pleasing|Objective|
 |14|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
 |15|What other features would you expect?|choice of two designs|Function|	
  
+# 3.2 BASIC SURVEY AND REQUIREMENT:
+|SL NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
+|------|-----------------------|------------|
+|1|Cost|Machine should be built within Rs.3000|  
 
 # 1.1 IDENTIFYING CLIENT'S OBJECTIVES
 
