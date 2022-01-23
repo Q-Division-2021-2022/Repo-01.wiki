@@ -52,7 +52,6 @@ DESIGN 3
 
 DESIGN 4
 
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/WhatsApp%20Image%202022-01-22%20at%2012.29.37%20PM.jpeg)
 
 
 						
