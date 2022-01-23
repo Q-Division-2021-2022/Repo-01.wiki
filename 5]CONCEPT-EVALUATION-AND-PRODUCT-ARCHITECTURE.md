@@ -32,9 +32,9 @@
 | |Portability|DATUM|This was used as datum|
 | |Use of Standard Parts|DATUM|This was used as datum|
 | |Cost|DATUM|This was used as datum|
-	Portability	plus plus 	wheels are used hence it is portable 
-	Use of Standard Parts	plus	as sensors are used 
-	Cost	minus	As more sensors and materials are required it costs more
+|3|Portability|plus plus|Wheels are used hence it is easily portable|
+| |Use of Standard Parts|plus|As sensors are used|
+| |Cost|minus|As more sensors and materials are required it costs more|
 ## SELECTED DESIGN
 ## PRODUCT ARCHITECTURE
 ## FUNCTION CLUSTERING
