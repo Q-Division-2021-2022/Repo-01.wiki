@@ -27,11 +27,11 @@
 | |Portability|minus|as the bot becomes heavy it is difficult to carry|
 | |Use of Standard Parts|plus|It uses many standard items like arduino and two stepper motors|
 | |Cost|plus plus| It requires the use of expensive items|
-|2|Safety|DATUM|This was used as datum|
-| |Ease of Use|DATUM|This was used as datum|
-| |Portability|DATUM|This was used as datum|
-| |Use of Standard Parts|DATUM|This was used as datum|
-| |Cost|DATUM|This was used as datum|
+|2|Safety|0|This was used as datum|
+| |Ease of Use|0|This was used as datum|
+| |Portability|0|This was used as datum|
+| |Use of Standard Parts|0|This was used as datum|
+| |Cost|0|This was used as datum|
 |3|Portability|plus plus|Wheels are used hence it is easily portable|
 | |Use of Standard Parts|plus|As sensors are used|
 | |Cost|minus|As more sensors and materials are required it costs more|
