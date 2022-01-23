@@ -35,11 +35,11 @@
 |3|Portability|plus plus|Wheels are used hence it is easily portable|
 | |Use of Standard Parts|plus|As sensors are used|
 | |Cost|minus|As more sensors and materials are required it costs more|
-## SELECTED DESIGN
+## 5.2 SELECTED DESIGN:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/WhatsApp%20Image%202022-01-23%20at%202.56.20%20PM.jpeg)
 
-## PRODUCT ARCHITECTURE
+## 5.3 PRODUCT ARCHITECTURE:
 
-## FUNCTION CLUSTERING
+## 5.4 FUNCTION CLUSTERING:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/Screenshot%20(16).png)
-## INTERACTION BETWEEN SUBSYSTEMS
+## 5.5 INTERACTION BETWEEN SUBSYSTEMS:
