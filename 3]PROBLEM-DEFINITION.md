@@ -19,11 +19,16 @@
 |15|What other features would you expect?|choice of two designs|Function|	
  
 # 3.2 BASIC SURVEY AND REQUIREMENT:
+
 |SL NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
 |------|-----------------------|------------|
-|1|Cost|Machine should be built within Rs.3000|  
+|1|Cost|The Machine should be built within Rs.3000|  
+|2|Number of designs to be drawn|The Machine should draw two designs|
+|3|Number of operations|The Machine should work good for 5-6 attempts|
+|4|Weight of the machine|It should be light weight and easily portable|
+|5|Materials to be used|It should be easily available and easy to use| 
 
-# 1.1 IDENTIFYING CLIENT'S OBJECTIVES
+# 3.4 IDENTIFYING CLIENT'S OBJECTIVES:
 
 |SL.NO|OBJECTIVES|
 |-----|----------|
@@ -34,11 +39,12 @@
 |5.|The machine should be Aesthetically pleasing.|
 |6.|The machine should be able to do filled rangoli design.|
 
-# PROBLEM DEFINITION 1.1
+# PROBLEM DEFINITION VERSION 1.1:
 
 Design a semi automatic Rangoli bot that is Portable, user friendly and Aesthetically pleasing.The bot should have a choice of two designs and should be able to do filled rangoli design. 
 
-# 1.2 IDENTIFYING CONSTRAINTS 
+# 3.4 IDENTIFYING CONSTRAINTS:
+
  |SL.NO|CONSTRAINTS|
  |-----|-----------|
  |1.|    The budget limit of the machine is 3000
@@ -47,10 +53,11 @@ Design a semi automatic Rangoli bot that is Portable, user friendly and Aestheti
  |4.|     The delivery time is 3 months 
  |5.|     The machine should be light weight 
 
-# PROBLEM DEFINITION 1.2 
+# PROBLEM DEFINITION VERSION 1.2: 
 Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be light weight and should be delivered within 3 months
 
-# 1.3 ESTABLISH FUNCTIONS             
+# 3.5 ESTABLISH FUNCTIONS:
+            
 |SL.NO|FUNCTIONS|
 |-----|---------|
 |1|Rangoli should be both designed and plane white
@@ -58,7 +65,7 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 |3|Machine should indicate when design is completed
 |4|Machine should have choice of two designs
 
-# PROBLEM DEFINITION 1.3
+# PROBLEM DEFINITION VERSION 1.3:
 
 Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white pattern should have choice of two designs and has to indicate when the design is complete
    
