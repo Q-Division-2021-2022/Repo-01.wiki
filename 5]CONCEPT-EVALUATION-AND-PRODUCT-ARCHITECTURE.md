@@ -1,3 +1,11 @@
+### Assign weights to the objectives:
+|Objectives|Weights|
+|----------|-------|
+|Safety|10|
+|Ease of use|7|
+|Portability|8|
+|Use of standard parts|4|
+|Cost|5				
 # PUGH CHART
 ## JUSTIFICATION FOR THE GIVEN SCORE
 ## SELECTED DESIGN
