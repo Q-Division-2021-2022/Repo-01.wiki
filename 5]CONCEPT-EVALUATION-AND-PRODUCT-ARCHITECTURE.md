@@ -43,3 +43,4 @@
 ## 5.4 FUNCTION CLUSTERING:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/Screenshot%20(16).png)
 ## 5.5 INTERACTION BETWEEN SUBSYSTEMS:
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/Screenshot%20(18).png)
