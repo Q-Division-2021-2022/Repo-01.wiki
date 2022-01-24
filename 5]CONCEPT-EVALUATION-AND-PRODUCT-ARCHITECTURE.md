@@ -45,4 +45,7 @@
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-clustering.png)
 
 ## 5.5 INTERACTION BETWEEN SUBSYSTEMS:
+
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/sub-system/sub-system(1).jpg)
+
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/sub-system/sub-system.png)
