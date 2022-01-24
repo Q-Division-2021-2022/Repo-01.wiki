@@ -36,10 +36,10 @@
 | |Portability|plus plus|Wheels are used hence it is easily portable|
 | |Use of Standard Parts|plus|As sensors are used|
 | |Cost|minus|As more sensors and materials are required it costs more|
-|4|safety|plus|no harmful materials used|
-| |Portability|Minus|bot is heavy to carry|
-| |use of standard parts|minus|less no of standard parts are used|
-| |Cost|minus|high cost components are used|
+|4|Safety|plus|No harmful materials used|
+| |Portability|Minus|Bot is heavy to carry|
+| |Use of standard parts|minus|Less number of standard parts are used|
+| |Cost|minus|High cost components are used|
 
 ## 5.2 SELECTED DESIGN:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)
