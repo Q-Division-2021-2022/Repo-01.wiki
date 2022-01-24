@@ -11,12 +11,12 @@
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|10|plus|DATUM|minus|plus|
 |Ease of use|7|minus minus|DATUM|minus|plus|
-|Portability|8|minus|DATUM|plus plus|minus|
+|Portability|8|minus|DATUM|plus plus|minus minus|
 |Use of standard parts|4|plus|DATUM|plus|minus|
 |Cost|5|plus plus|DATUM|minus|minus|
 |Score(+)|34|18|0|20|17|
-|Score(-)|0|-22|0|-22|17|
-|Total|34|-4|0|-2|-1|
+|Score(-)|0|-22|0|-22|-25|
+|Total|34|-4|0|-2|-8|
 
 ## 5.1 JUSTIFICATION FOR THE GIVEN SCORE:
 
