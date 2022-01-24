@@ -40,15 +40,14 @@
 
 DESIGN 1 
 
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/IMG-20220122-WA0001.jpg)
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-1.jpg)
 
 DESIGN 2
 
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/IMG-20220123-WA0000.jpg)
-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)
 DESIGN 3
 
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/wiki_images/WhatsApp%20Image%202022-01-22%20at%201.56.40%20AM%20(1).jpeg)
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-3.jpeg)
 
 DESIGN 4
 
