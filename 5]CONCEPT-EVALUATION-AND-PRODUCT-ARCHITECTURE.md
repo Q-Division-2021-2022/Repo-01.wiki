@@ -9,14 +9,14 @@
 # PUGH CHART:
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|10|plus|DATUM|minus||
-|Ease of use|7|minus minus|DATUM|minus||
-|Portability|8|minus|DATUM|plus plus||
-|Use of standard parts|4|plus|DATUM|plus||
-|Cost|5|plus plus|DATUM|minus||
-|Score(+)|34|18|0|20||
-|Score(-)|0|-22|0|-22||
-|Total|34|-4|0|-2||
+|Safety|10|plus|DATUM|minus|plus|
+|Ease of use|7|minus minus|DATUM|minus|plus|
+|Portability|8|minus|DATUM|plus plus|minus|
+|Use of standard parts|4|plus|DATUM|plus|minus|
+|Cost|5|plus plus|DATUM|minus|minus|
+|Score(+)|34|18|0|20|17|
+|Score(-)|0|-22|0|-22|17|
+|Total|34|-4|0|-2|-1|
 
 ## 5.1 JUSTIFICATION FOR THE GIVEN SCORE:
 
@@ -35,7 +35,7 @@
 |3|Safety|minus|As more electrical components are used it is not safe|
 | |Portability|plus plus|Wheels are used hence it is easily portable|
 | |Use of Standard Parts|plus|As sensors are used|
-| |Cost|minus|As more sensors and materials are required it costs more|
+| |Cost|minus|As more sensors and materials are required it costs more|4|safety|plus|
 
 ## 5.2 SELECTED DESIGN:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)
