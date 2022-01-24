@@ -35,7 +35,8 @@
 |3|Safety|minus|As more electrical components are used it is not safe|
 | |Portability|plus plus|Wheels are used hence it is easily portable|
 | |Use of Standard Parts|plus|As sensors are used|
-| |Cost|minus|As more sensors and materials are required it costs more|4|safety|plus|
+| |Cost|minus|As more sensors and materials are required it costs more|4|
+
 
 ## 5.2 SELECTED DESIGN:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)
