@@ -1,4 +1,4 @@
-# ESTABLISHING FUNCTIONS
+# 4.1 ESTABLISHING FUNCTIONS:
 ## FUNCTION IN PERSPECTIVE OF USER AND DESIGNER
 
 |SL NO.|USER PERSPECTIVE|DESIGNER PERSPECTIVE|
@@ -17,11 +17,10 @@
 |12|	|Refill the colour|
 |13|	|Detect the obstacle|
 
-## FUNCTION TREE
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/Screenshot%20(15).png)
+## 4.2 FUNCTION TREE:
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-tree.png)
 
-
-## MORPHOLOGICAL CHART
+## 4.3 MORPHOLOGICAL CHART:
 
 |Subfunctions|Means 1|Means 2|Means 3|Means 4|Means 5|
 |------------|-------|-------|-------|-------|-------|			
@@ -36,7 +35,7 @@
 |Place a container to store rangoli|Plastic Box|Oil Paper box|Rangoli pen|Plastic bottle|
 |Pics|![](https://5.imimg.com/data5/SELLER/Default/2020/9/IS/YG/ZX/24944459/vibrant-6-colour-rangoli-powder-200-gm-each-with-transparent-storage-box-500x500.png)|![](https://www.sinceyoungpackage.com/wp-content/uploads/oil-proof-kraft-paper-tray-wholesale04.jpg)|![](https://5.imimg.com/data5/SELLER/Default/2021/1/AC/QJ/GZ/24420519/rangoli-pen-multi-5-500x500.jpeg)|![](https://m.media-amazon.com/images/I/7120lE1T5iL._SL1500_.jpg)
 
-## Generated Concepts:
+## 4.4 GENERATED CONCEPTS:
 
 DESIGN 1 
 
