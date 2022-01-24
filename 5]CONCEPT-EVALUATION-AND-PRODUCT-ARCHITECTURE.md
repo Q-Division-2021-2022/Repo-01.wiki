@@ -13,10 +13,10 @@
 |Ease of use|7|minus minus|DATUM|minus||
 |Portability|8|minus|DATUM|plus plus||
 |Use of standard parts|4|plus|DATUM|plus||
-|Cost|5|plus plus|DATUM|minus|minus|
-|Score(+)|34|18|0|20|12|
-|Score(-)|0|-22|0|-22|-29|
-|Total|34|-4|0|-2|-17|
+|Cost|5|plus plus|DATUM|minus||
+|Score(+)|34|18|0|20||
+|Score(-)|0|-22|0|-22||
+|Total|34|-4|0|-2||
 
 ## 5.1 JUSTIFICATION FOR THE GIVEN SCORE:
 
@@ -32,7 +32,8 @@
 | |Portability|0|This was used as datum|
 | |Use of Standard Parts|0|This was used as datum|
 | |Cost|0|This was used as datum|
-|3|Portability|plus plus|Wheels are used hence it is easily portable|
+|3|Safety|minus|As more electrical components are used it is not safe|
+| |Portability|plus plus|Wheels are used hence it is easily portable|
 | |Use of Standard Parts|plus|As sensors are used|
 | |Cost|minus|As more sensors and materials are required it costs more|
 
