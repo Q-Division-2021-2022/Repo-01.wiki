@@ -78,7 +78,7 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 
 # PROBLEM DEFINITION VERSION 1.3:
 
-Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.The machine should be able to move front back right and left .
+Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.The machine should be able to move front back right and left . The machine should be able to move to right left back and front.
   
 # PROBLEM DEFINITION :
 Design a bot to draw a rangoli design for household/commercial purpose .The bot should be semiautomatic, portable , user friendly , light weight with asthetic look . The bot should be able to fill the rangoli design completely . The cost of the rangoli bot should be 3000 and size must be 1ft/1ft/1ft and that of the design must be 1ft/1ft. The machine should have  choice of two designs . The machine should be delivered in 3 months . The bot must indicate when the rangoli gets over,should indicate the completion of process and should be able to detect the obstacle. The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.
