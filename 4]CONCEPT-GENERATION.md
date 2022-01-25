@@ -12,10 +12,9 @@
 |7|	|Move the bot to the left|
 |8|	|Move the bot backwards|
 |9|	|Move the bot to the front|
-|10|	|Check the availabilty of colour|
-|11|	|Check the availabilty of rangoli|
-|12|	|Refill the colour|
-|13|	|Detect the obstacle|
+|10|	|Check the availabilty of rangoli|
+|11|	|Refill the colour|
+|12|	|Detect the obstacle|
 
 ## 4.2 FUNCTION TREE:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-tree.png)
