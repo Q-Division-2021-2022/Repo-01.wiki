@@ -36,7 +36,7 @@
 |Control System| Arduino remotes| Radio control remote|Wireless relay module|
 |Pics|![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxZrHvbDm7exzTjHwgDnxHbOgPhX-290zGKw&usqp=CAU)|![](https://robu.in/wp-content/uploads/2017/09/HTB1Nl5ARXXXXXc.XFXXq6xXFXXXt.jpg)
 |Direction Change|DC motor|Servo motor|Stepper motor|Driver motor|
-|Pics|
+|Pics|![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F2389721-01.jpg)|![](https://m.media-amazon.com/images/I/61yfIwAxe0L._SL1421_.jpg)|![](https://a.pololu-files.com/picture/0J2976.1200.jpg?adc8ad7532399b7ff1e0f1ccf516a582)|![](https://m.media-amazon.com/images/I/51rn7-C8WmL._AC_SS450_.jpg)
 
 ## 4.4 GENERATED CONCEPTS:
 
