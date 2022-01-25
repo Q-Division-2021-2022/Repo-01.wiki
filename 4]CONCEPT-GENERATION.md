@@ -5,7 +5,7 @@
 |------|----------------|--------------------|
 |1|Make a rangoli Design|Place a container to store the rangoli powder|
 |2| Indication when rangoli gets over in the container |Place a sensor when rangoli gets over|
-|3|Machine should have a choice of two designs| Move the bot|
+|3|Machine should play music while dispensing rangoli| Move the bot|
 |4|Indication when the design is completed|Pour the rangoli in appropriate quantity|
 |5|	|Place the holder|
 |6|	|Move the bot to the right| 
