@@ -5,7 +5,8 @@
 |Ease of use|7|
 |Portability|8|
 |Use of standard parts|4|
-|Cost|5|			
+|Cost|5|	
+		
 # PUGH CHART:
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
@@ -42,7 +43,7 @@
 | |Cost|minus|High cost components are used|
 
 ## 5.2 SELECTED DESIGN:
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)
+
 
 ## 5.3 PRODUCT ARCHITECTURE:
 
