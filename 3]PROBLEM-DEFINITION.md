@@ -16,7 +16,6 @@
 |12|Should it be user friendly?|Userfriendly|Objective|
 |13|How do you want the machine to look?|Asthetical pleasing|Objective|
 |14|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
-|15|What other features would you expect?|choice of two designs|Function|	
  
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
