@@ -15,6 +15,7 @@
 |11|Should it be user friendly?|Userfriendly|Objective|
 |12|How do you want the machine to look?|Asthetical pleasing|Objective|
 |13|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
+|14|should the machine detect obstacles?|yes|Function|
  
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
