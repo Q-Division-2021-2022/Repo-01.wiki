@@ -57,7 +57,7 @@ Design a semi automatic Rangoli bot that is Portable, user friendly , light weig
 
 
 # PROBLEM DEFINITION VERSION 1.2: 
-Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be delivered within 3 months
+Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should have a choice of two designs .The machine should be delivered within 3 months
 
 # 3.5 ESTABLISH FUNCTIONS:
             
