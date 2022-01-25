@@ -3,17 +3,19 @@
 
 |SL NO.|USER PERSPECTIVE|DESIGNER PERSPECTIVE|
 |------|----------------|--------------------|
-|1|Make a rangoli Design|Place the holder|
+|1|Make a rangoli Design|Place the holder for rangoli bottle|
 |2| Indication when rangoli gets over in the container |Place a sensor for detection of rangoli when it gets over|
 |3|Machine should play music while dispensing rangoli| Move the bot|
 |4|Indication when the design is completed|Pour the rangoli in appropriate quantity|
-|5|	|Detect the obstacle|
+|5|Refill the rangoli(both colour and white) bottle when it gets over|Detect the obstacle|
 |6|	|Move the bot to the right| 
 |7|	|Move the bot to the left|
 |8|	|Move the bot backwards|
 |9|	|Move the bot to the front|
 |10|	|Check the availabilty of rangoli|
 |11|	|Refill the colour|
+|12|    |Store Rangoli|
+|13|    |Alert by giving if there is any obstacle|
 
 ## 4.2 FUNCTION TREE:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-tree.png)
