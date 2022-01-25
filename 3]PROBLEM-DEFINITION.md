@@ -66,7 +66,9 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 |-----|---------|
 |1|The machine should indicate when Rangoli is over in container
 |2|Machine should indicate when design is completed
-|3|Should detect obstacles
+|3|The machine Should detect obstacles
+|4|The macine should clean the floor before dispensing rangoli
+|5|The machine should play music while dispensing rangoli
 
 
 # PROBLEM DEFINITION VERSION 1.3:
