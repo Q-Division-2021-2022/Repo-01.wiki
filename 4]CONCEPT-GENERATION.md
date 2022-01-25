@@ -19,11 +19,11 @@
 |14|    |Casing the bot by some appropriate material|
 
 ## 4.2 FUNCTION TREE:
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-tree.png)
+
 
 ## 4.3 MORPHOLOGICAL CHART:
 
-|Subfunctions|Means 1|Means 2|Means 3|Means 4|Means 5|
+|Sub functions|Means 1|Means 2|Means 3|Means 4|Means 5|
 |------------|-------|-------|-------|-------|-------|			
 |Indication when rangoli gets over|LED|Music|Beep|LCD Screen|
  |Pics|![](https://m.media-amazon.com/images/I/51WCKPn1JyL.jpg)|![](https://yt3.ggpht.com/jDNqXA_oVtceDYJVGbIGQTORj0iy38ycJ88R619zwiH9RFKXxPsTqu9y54ZksPzungtRkl5a=s900-c-k-c0x00ffffff-no-rj)|![](https://play-lh.googleusercontent.com/9c_xBp2dlt_rjNx0F3wAe_uVGnpR4_W3lyfTCBvrdDENVCAgovZ7xh2s8rPdb_jIe8yU)|![](https://docs.arduino.cc/static/3125b3e443d4d75010f8547b6b5acca4/1ff84/A000096_featured_2.png)
