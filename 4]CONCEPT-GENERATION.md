@@ -19,7 +19,7 @@
 |14|    |Casing the bot by some appropriate material|
 
 ## 4.2 FUNCTION TREE:
-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-tree.jpg)
 
 ## 4.3 MORPHOLOGICAL CHART:
 
