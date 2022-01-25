@@ -40,7 +40,7 @@
 |Direction Change|DC motor|Servo motor|Stepper motor|Driver motor|
 |Pics|![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F2389721-01.jpg)|![](https://m.media-amazon.com/images/I/61yfIwAxe0L._SL1421_.jpg)|![](https://a.pololu-files.com/picture/0J2976.1200.jpg?adc8ad7532399b7ff1e0f1ccf516a582)|![](https://m.media-amazon.com/images/I/51rn7-C8WmL._AC_SS450_.jpg)
 |Casing materials|Plastic body|Steel body|Aluminium body|
-|Pics|![](https://sc04.alicdn.com/kf/HTB1EzFkgMoQMeJjy0Foq6AShVXat.jpg)|![](https://5.imimg.com/data5/WX/TL/MY-2436862/wear-resistant-steel-500x500.jpg)|![](https://content.instructables.com/ORIG/FAS/K1X3/J5IFXYUN/FASK1X3J5IFXYUN.jpg?auto=webp&frame=1&width=320&md=cea1817ae04447c24be9f1927bd5f154)
+|Pics|![](https://sc04.alicdn.com/kf/HTB1EzFkgMoQMeJjy0Foq6AShVXat.jpg)|![](https://i.pinimg.com/736x/4c/10/da/4c10da916211cb12e16d08f8e2cc668a.jpg)|![](https://content.instructables.com/ORIG/FAS/K1X3/J5IFXYUN/FASK1X3J5IFXYUN.jpg?auto=webp&frame=1&width=320&md=cea1817ae04447c24be9f1927bd5f154)|
 
 ## 4.4 GENERATED CONCEPTS:
 
