@@ -35,16 +35,15 @@
 |-----|----------|
 |1.|The machine has to be semi automatic.|
 |2.|The machine has to be Portable.|
-|3.|The machine should have a choice of two designs.|
-|4.|The machine should be user friendly.|
-|5.|The machine should be Aesthetically pleasing.|
-|6.|The machine should be able to do filled rangoli design.|
-|7.|The machine should be light weight|
+|3.|The machine should be user friendly.|
+|4.|The machine should be Aesthetically pleasing.|
+|5.|The machine should be able to do filled rangoli design.|
+|6.|The machine should be light weight|
 
 
 # PROBLEM DEFINITION VERSION 1.1:
 
-Design a semi automatic Rangoli bot that is Portable, user friendly and Aesthetically pleasing.The bot should have a choice of two designs and should be able to do filled rangoli design. 
+Design a semi automatic Rangoli bot that is Portable, user friendly , light weight and Aesthetically pleasing.The bot should be able to do filled rangoli design. 
 
 # 3.4 IDENTIFYING CONSTRAINTS:
 
@@ -58,7 +57,7 @@ Design a semi automatic Rangoli bot that is Portable, user friendly and Aestheti
 
 
 # PROBLEM DEFINITION VERSION 1.2: 
-Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be light weight and should be delivered within 3 months
+Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be delivered within 3 months
 
 # 3.5 ESTABLISH FUNCTIONS:
             
@@ -73,6 +72,6 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 
 # PROBLEM DEFINITION VERSION 1.3:
 
-Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white pattern should have choice of two designs and has to indicate when the design is complete
-   
+Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.
+  
 # PROBLEM DEFINITION :
