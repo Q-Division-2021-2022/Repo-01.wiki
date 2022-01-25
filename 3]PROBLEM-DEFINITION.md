@@ -10,7 +10,7 @@
 |6|What should be the size of the machine?|1ftx1ftx1ft|Constraint|
 |7|Do you need indication once the rangoli gets over in container?|Yes|Function|
 |8|Do you need the indication when the design is completed?|yes|Constraint|
-|9|Should the machine do multiple designs or a single design?|Choice of 2 designs|Objective|
+|9|Should the machine do multiple designs or a single design?|Choice of 2 designs|Constraint|
 |10|Do you have any limitations on weight of the machine?|Lightweight|Objective|
 |11|What should be the delivery time ?|3 months|Constraint|
 |12|Should it be user friendly?|Userfriendly|Objective|
@@ -52,6 +52,8 @@ Design a semi automatic Rangoli bot that is Portable, user friendly and Aestheti
  |2.|     The size of the machine is 1ft*1ft 
  |3.|     The size of the rangoli design is 1ftx1ftx1ft
  |4.|     The delivery time is 3 months 
+ |5.| The machine should do multiple designs or a single design
+
 
 # PROBLEM DEFINITION VERSION 1.2: 
 Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should be light weight and should be delivered within 3 months
