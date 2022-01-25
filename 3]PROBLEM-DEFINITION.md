@@ -61,9 +61,8 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
             
 |SL.NO|FUNCTIONS|
 |-----|---------|
-|1|Rangoli should be both designed and plane white
-|2|The machine should indicate when Rangoli is over in container
-|3|Machine should indicate when design is completed
+|1|The machine should indicate when Rangoli is over in container
+|2|Machine should indicate when design is completed
 
 # PROBLEM DEFINITION VERSION 1.3:
 
