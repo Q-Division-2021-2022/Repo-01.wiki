@@ -4,18 +4,17 @@
 |------|---------|-------|--------------------------------|
 |1|What is your budget limit?|Rs 3000|Constraint|
 |2|What should be the size of the rangoli design?|within 1ft*1ft|Constraint|
-|3|Do you need a multi colour rangoli or plane white?|Both|Function|
-|4|How do you want the machine to operate?|Semi Automatic|Objective|
-|5|Should the machine be fixed or portable?|Portable|Objective|
-|6|What should be the size of the machine?|1ftx1ftx1ft|Constraint|
-|7|Do you need indication once the rangoli gets over in container?|Yes|Function|
-|8|Do you need the indication when the design is completed?|yes|Constraint|
-|9|Should the machine do multiple designs or a single design?|Choice of 2 designs|Constraint|
-|10|Do you have any limitations on weight of the machine?|Lightweight|Objective|
-|11|What should be the delivery time ?|3 months|Constraint|
-|12|Should it be user friendly?|Userfriendly|Objective|
-|13|How do you want the machine to look?|Asthetical pleasing|Objective|
-|14|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
+|3|How do you want the machine to operate?|Semi Automatic|Objective|
+|4|Should the machine be fixed or portable?|Portable|Objective|
+|5|What should be the size of the machine?|1ftx1ftx1ft|Constraint|
+|6|Do you need indication once the rangoli gets over in container?|Yes|Function|
+|7|Do you need the indication when the design is completed?|yes|Constraint|
+|8|Should the machine do multiple designs or a single design?|Choice of 2 designs|Constraint|
+|9|Do you have any limitations on weight of the machine?|Lightweight|Objective|
+|10|What should be the delivery time ?|3 months|Constraint|
+|11|Should it be user friendly?|Userfriendly|Objective|
+|12|How do you want the machine to look?|Asthetical pleasing|Objective|
+|13|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
  
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
@@ -52,7 +51,7 @@ Design a semi automatic Rangoli bot that is Portable, user friendly and Aestheti
  |2.|     The size of the machine is 1ft*1ft 
  |3.|     The size of the rangoli design is 1ftx1ftx1ft
  |4.|     The delivery time is 3 months 
- |5.| The machine should do multiple designs or a single design
+ |5.|     The machine should have a choice of two designs
 
 
 # PROBLEM DEFINITION VERSION 1.2: 
@@ -65,7 +64,6 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 |1|Rangoli should be both designed and plane white
 |2|The machine should indicate when Rangoli is over in container
 |3|Machine should indicate when design is completed
-|4|Machine should have choice of two designs
 
 # PROBLEM DEFINITION VERSION 1.3:
 
