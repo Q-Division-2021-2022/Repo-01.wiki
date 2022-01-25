@@ -15,7 +15,7 @@
 |10|	|Check the availabilty of rangoli|
 |11|	|Refill the colour|
 |12|    |Store Rangoli|
-|13|    |Alert by giving if there is any obstacle|
+|13|    |Alert by giving alarm if there is any obstacle|
 
 ## 4.2 FUNCTION TREE:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-tree.png)
