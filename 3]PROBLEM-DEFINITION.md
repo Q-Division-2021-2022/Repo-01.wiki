@@ -18,7 +18,10 @@
 |14|should the machine detect obstacles?|yes|Function|
 |15|Do you want the floor to be cleaned before dispensing rangoli?|yes|Function|
 |16|Do you want the machine to play music while dispensing rangoli?|yes|Function|
- 
+|17|Do you want the bot to move front ?|yes|Function|
+|18|Do you want the bot to move back?|yes|Function| 
+|19|Do you want the bot to move right?|yes|function|
+|20|Do you want the bot to move left|yes|function|
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
 |SL NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
@@ -68,11 +71,14 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 |3|The machine Should detect obstacles
 |4|The macine should clean the floor before dispensing rangoli
 |5|The machine should play music while dispensing rangoli
-
+|6|The machine should move left
+|7|The machine should move right 
+|8|The machine should move back 
+|9|The machine should move front 
 
 # PROBLEM DEFINITION VERSION 1.3:
 
-Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.
+Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.The machine should be able to move front back right and left .
   
 # PROBLEM DEFINITION :
 Design a bot to draw a rangoli design for household/commercial purpose .The bot should be semiautomatic, portable , user friendly , light weight with asthetic look . The bot should be able to fill the rangoli design completely . The cost of the rangoli bot should be 3000 and size must be 1ft/1ft/1ft and that of the design must be 1ft/1ft. The machine should have  choice of two designs . The machine should be delivered in 3 months . The bot must indicate when the rangoli gets over,should indicate the completion of process and should be able to detect the obstacle. The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.
