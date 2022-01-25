@@ -11,7 +11,7 @@
 |7|Do you need indication once the rangoli gets over in container?|Yes|Function|
 |8|Do you need the indication when the design is completed?|yes|Function|
 |9|Should the machine do multiple designs or a single design?|Choice of 2 designs|Objective|
-|10|Do you have any limitations on weight of the machine?|Lightweight|Constraint|
+|10|Do you have any limitations on weight of the machine?|Lightweight|Objective|
 |11|What should be the delivery time ?|3 months|Constraint|
 |12|Should it be user friendly?|Userfriendly|Objective|
 |13|How do you want the machine to look?|Asthetical pleasing|Objective|
