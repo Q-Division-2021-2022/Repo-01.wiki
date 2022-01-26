@@ -33,10 +33,11 @@
 | |Portability|0|This was used as datum|
 | |Weight|0|This was used as datum|
 | |Aesthetic Look|0|This was used as datum|
-|3|Safety|minus|As more electrical components are used it is not safe|
+|3|safety|minus|As more electrical components are used it is not safe|
 | |Portability|plus plus|Wheels are used hence it is easily portable|
-| |Use of Standard Parts|plus|As sensors are used|
-| |Cost|minus|As more sensors and materials are required it costs more|
+| |weight|plus|As sensors are used and light weight wheel are used the weight is less|
+| |user friendly|minus| As more electrical devices are used its not user friendly|
+| |Asthetic look |plus| As the design has considerably gud asthetic look|
 |4|Safety|plus|No harmful materials used|
 | |Portability|Minus|Bot is heavy to carry|
 | |Use of standard parts|minus|Less number of standard parts are used|
