@@ -1,20 +1,20 @@
 ### Assign weights to the objectives:
 |Objectives|Weights|
 |----------|-------|
-|Safety|10|
-|Ease of use|7|
+|User Friendly(Ease of use)|10|	
+|Safety|7|
+|Aesthetic look|5|
+|Weight|4|
 |Portability|8|
-|Use of standard parts|4|
-|Cost|5|	
 		
 # PUGH CHART:
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|10|plus|DATUM|minus|plus|
-|Ease of use|7|minus minus|DATUM|minus|plus|
+|User Friendly(Ease of use)|10||plus|DATUM|minus|plus|
+|Safety|7|minus minus|DATUM|minus|plus|
 |Portability|8|minus|DATUM|plus plus|minus minus|
-|Use of standard parts|4|plus|DATUM|plus|minus|
-|Cost|5|plus plus|DATUM|minus|minus|
+|Weight|4|plus|DATUM|plus|minus|
+|Aesthetic look|5|plus plus|DATUM|minus|minus|
 |Score(+)|34|18|0|20|17|
 |Score(-)|0|-22|0|-22|-25|
 |Total|34|-4|0|-2|-8|
