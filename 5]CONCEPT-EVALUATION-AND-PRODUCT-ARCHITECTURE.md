@@ -14,10 +14,10 @@
 |Safety|7|minus minus|DATUM|minus|plus|
 |Portability|8|minus|DATUM|plus plus|minus minus|
 |Weight|4|plus|DATUM|plus|minus|
-|Aesthetic look|5|plus plus|DATUM|minus|minus|
-|Score(+)|34|18|0|20|17|
+|Aesthetic look|5|plus|DATUM|minus|minus|
+|Score(+)|34|19|0|20|17|
 |Score(-)|0|-22|0|-22|-25|
-|Total|34|-4|0|-2|-8|
+|Total|34|-3|0|-2|-8|
 
 ## 5.1 JUSTIFICATION FOR THE GIVEN SCORE:
 
