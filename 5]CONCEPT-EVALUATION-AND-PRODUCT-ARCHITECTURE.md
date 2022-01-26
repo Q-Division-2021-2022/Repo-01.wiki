@@ -43,7 +43,8 @@
 | |Cost|minus|High cost components are used|
 
 ## 5.2 SELECTED DESIGN:
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)))
+(![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpg))
+
 ## 5.3 PRODUCT ARCHITECTURE:
 
 ## 5.4 FUNCTION CLUSTERING:
