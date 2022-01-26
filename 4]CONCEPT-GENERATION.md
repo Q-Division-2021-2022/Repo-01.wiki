@@ -49,8 +49,7 @@ DESIGN 1
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-1.jpg)
 
 DESIGN 2
-
-![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpeg)
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpg)
 
 DESIGN 3
 
