@@ -25,8 +25,8 @@
 
 |Sub functions|Means 1|Means 2|Means 3|Means 4|Means 5|
 |------------|-------|-------|-------|-------|-------|			
-|Indication when rangoli gets over|LED|Music|Beep|LCD Screen|
- |Pics|![](https://m.media-amazon.com/images/I/51WCKPn1JyL.jpg)|![](https://yt3.ggpht.com/jDNqXA_oVtceDYJVGbIGQTORj0iy38ycJ88R619zwiH9RFKXxPsTqu9y54ZksPzungtRkl5a=s900-c-k-c0x00ffffff-no-rj)|![](https://play-lh.googleusercontent.com/9c_xBp2dlt_rjNx0F3wAe_uVGnpR4_W3lyfTCBvrdDENVCAgovZ7xh2s8rPdb_jIe8yU)|![](https://docs.arduino.cc/static/3125b3e443d4d75010f8547b6b5acca4/1ff84/A000096_featured_2.png)
+|Indication when rangoli gets over|LED|Music|Beep|LCD Screen|LED Pins|
+ |Pics|![](https://m.media-amazon.com/images/I/51WCKPn1JyL.jpg)|![](https://yt3.ggpht.com/jDNqXA_oVtceDYJVGbIGQTORj0iy38ycJ88R619zwiH9RFKXxPsTqu9y54ZksPzungtRkl5a=s900-c-k-c0x00ffffff-no-rj)|![](https://play-lh.googleusercontent.com/9c_xBp2dlt_rjNx0F3wAe_uVGnpR4_W3lyfTCBvrdDENVCAgovZ7xh2s8rPdb_jIe8yU)|![](https://docs.arduino.cc/static/3125b3e443d4d75010f8547b6b5acca4/1ff84/A000096_featured_2.png)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2niQYQIs0NkwUMMXkPcvbH694jWd4sKAZkA&usqp=CAU)
 |Draw rangoli |Stensils|Bottle with a hole|Cones|Marble rangoli fillers|Funnel|
 |Pics|![](https://m.media-amazon.com/images/I/81R+eChJi2L._AC_SX466_.jpg)|![](https://manoa.hawaii.edu/sealearning/sites/default/files/styles/third-page-width/public/aquaponics%20hole%20in%20cap_0.jpg?itok=OJp4E5C_)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpIBEnBmdY5mT_NxWMr7LSQioW-icsBk_vgQ&usqp=CAU)|![](https://images-eu.ssl-images-amazon.com/images/I/41Ny8FplY1L._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_SCLZZZZZZZ_FMpng_BG255%2C255%2C255.jpg)|![](https://rukminim1.flixcart.com/image/416/416/kazor680/funnel/g/g/y/funnel-2-fidi-original-imafsgyt7ptkhbbg.jpeg?q=70)|
 |Detect obstacle|Ultrasonic Sensor|Infrared Sensor|LIDAR|Sharp Distance Sensor(10-80cm range)|
