@@ -10,7 +10,7 @@
 # PUGH CHART:
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|User Friendly(Ease of use)|10||plus|DATUM|minus|plus|
+|User Friendly(Ease of use)|10|plus|DATUM|minus| plus|
 |Safety|7|minus minus|DATUM|minus|plus|
 |Portability|8|minus|DATUM|plus plus|minus minus|
 |Weight|4|plus|DATUM|plus|minus|
