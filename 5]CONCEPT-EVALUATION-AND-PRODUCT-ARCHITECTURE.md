@@ -48,6 +48,7 @@
 
 ## 5.3 PRODUCT ARCHITECTURE:
 |SL.No.|Objectives Observed|
+|------|-------------------|
 |1|Semi-automatic|
 |2|Portable|
 |3|User friendly|
