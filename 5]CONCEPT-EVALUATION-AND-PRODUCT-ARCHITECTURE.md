@@ -27,17 +27,17 @@
 | |Safety|minus minus|It is less safe| 
 | |Portability|minus|as the bot has to many wire connections it is difficult to carry|
 | |weight|plus|It is moderately heavy as it uses many standard parts|
-| |Aesthetical look|plus| With proper architecture it looks good|
+| |Aesthethical look|plus| With proper architecture it looks good|
 |2|User Friendly|0|This was used as datum|
 | |Safety|0|This was used as datum|
 | |Portability|0|This was used as datum|
 | |Weight|0|This was used as datum|
 | |Aesthetic Look|0|This was used as datum|
-|3|safety|minus|As more electrical components are used it is not safe|
+|3|Safety|minus|As more electrical components are used it is not safe|
 | |Portability|plus plus|Wheels are used hence it is easily portable|
-| |weight|plus|As sensors are used and light weight wheel are used the weight is less|
-| |user friendly|minus| As more electrical devices are used its not user friendly|
-| |Asthetic look |plus| As the design has considerably gud asthetic look|
+| |Weight|plus|As sensors are used and light weight wheel are used the weight is less|
+| |User friendly|minus| As more electrical devices are used it's not user friendly|
+| |Aesthetic look |plus| As the design has considerably good aesthetic look|
 |4|Safety|plus|No harmful materials used|
 | |Portability|Minus|Bot is heavy to carry|
 | |Use of standard parts|minus|Less number of standard parts are used|
@@ -47,6 +47,13 @@
 (![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpg))
 
 ## 5.3 PRODUCT ARCHITECTURE:
+|SL.No.|Objectives Observed|
+|1|Semi-automatic|
+|2|Portable|
+|3|User friendly|
+|4|Aesthetically pleasing|
+|5|Filled design|
+|6|Light weight|
 
 ## 5.4 FUNCTION CLUSTERING:
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/flowcharts/function-clutering(2).jpg)
