@@ -23,11 +23,11 @@
 
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----------|---------|---------------|---------------------------|
-|1|Safety|plus|	It is moderately safe to use|
-| |Ease of Use|minus minus|It involves complex programming| 
-| |Portability|minus|as the bot becomes heavy it is difficult to carry|
-| |Use of Standard Parts|plus|It uses many standard items like arduino and two stepper motors|
-| |Cost|plus plus| It requires the use of expensive items|
+|1|User friendly(ease of use)|plus|it is moderately safe to use as it involves complex programming
+| |Safety|minus minus|It is less safe| 
+| |Portability|minus|as the bot has to many wire connections it is difficult to carry|
+| |weight|plus|It is moderately heavy as it uses many standard parts|
+| |Aesthetical look|plus| With proper architecture it looks good|
 |2|User Friendly|0|This was used as datum|
 | |Safety|0|This was used as datum|
 | |Portability|0|This was used as datum|
