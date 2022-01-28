@@ -6,6 +6,7 @@
 |Aesthetic look|5|
 |Weight|4|
 |Portability|8|
+|Automatic|3|
 		
 # PUGH CHART:
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
@@ -15,9 +16,10 @@
 |Portability|8|minus|DATUM|plus plus|minus minus|
 |Weight|4|plus|DATUM|plus|minus|
 |Aesthetic look|5|plus|DATUM|minus|minus|
+|Automatic|3|Minus|DATUM|Minus|Minus|
 |Score(+)|34|19|0|20|17|
-|Score(-)|0|-22|0|-22|-25|
-|Total|34|-3|0|-2|-8|
+|Score(-)|0|-25|0|-25|-28|
+|Total|34|-6|0|-5|-11|
 
 ## 5.1 JUSTIFICATION FOR THE GIVEN SCORE:
 
@@ -28,16 +30,19 @@
 | |Portability|minus|as the bot has to many wire connections it is difficult to carry|
 | |weight|plus|It is moderately heavy as it uses many standard parts|
 | |Aesthethical look|plus| With proper architecture it looks good|
+| |Automatic|Minus|It is not completely automatic because it needs manual help|
 |2|User Friendly|0|This was used as datum|
 | |Safety|0|This was used as datum|
 | |Portability|0|This was used as datum|
 | |Weight|0|This was used as datum|
 | |Aesthetic Look|0|This was used as datum|
+| |Automatic|0|This was used as datum|
 |3|Safety|minus|As more electrical components are used it is not safe|
 | |Portability|plus plus|Wheels are used hence it is easily portable|
 | |Weight|plus|As sensors are used and light weight wheel are used the weight is less|
 | |User friendly|minus| As more electrical devices are used it's not user friendly|
 | |Aesthetic look |plus| As the design has considerably good aesthetic look|
+| |Automatic|Minus|there is no inbuilt mechanism for filling back the rangoli when it gets over|
 |4|Safety|plus|No harmful materials used|
 | |Portability|Minus|Bot is heavy to carry|
 | |Use of standard parts|minus|Less number of standard parts are used|
