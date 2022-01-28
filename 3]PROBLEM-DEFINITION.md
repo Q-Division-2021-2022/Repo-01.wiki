@@ -14,15 +14,14 @@
 |10|What should be the delivery time ?|3 months|Constraint|
 |11|Should it be user friendly?|Userfriendly|Objective|
 |12|How do you want the machine to look?|Asthetical pleasing|Objective|
-|13|Do you need filled rangoli design or dotted rangoli design?|filled|Objective|
-|14|should the machine detect obstacles?|yes|Function|
-|15|Do you want the floor to be cleaned before dispensing rangoli?|yes|Function|
-|16|Do you want the machine to play music while dispensing rangoli?|yes|Function|
-|17|Do you want the bot to move front ?|yes|Function|
-|18|Do you want the bot to move back?|yes|Function| 
-|19|Do you want the bot to move right?|yes|function|
-|20|Do you want the bot to move left|yes|function|
-|21|Should the bot be safer to use?|Yes|Objective|
+|13|should the machine detect obstacles?|yes|Function|
+|14|Do you want the floor to be cleaned before dispensing rangoli?|yes|Function|
+|15|Do you want the machine to play music while dispensing rangoli?|yes|Function|
+|16|Do you want the bot to move front ?|yes|Function|
+|17|Do you want the bot to move back?|yes|Function| 
+|18|Do you want the bot to move right?|yes|function|
+|19|Do you want the bot to move left|yes|function|
+|20|Should the bot be safer to use?|Yes|Objective|
 
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
@@ -42,9 +41,8 @@
 |2.|The machine has to be Portable.|
 |3.|The machine should be user friendly.|
 |4.|The machine should be Aesthetically pleasing.|
-|5.|The machine should be able to do filled rangoli design.|
-|6.|The machine should be light weight|
-|7.|The machine should be safer to use|
+|7.|The machine should be light weight|
+|8.|The machine should be safer to use|
 
 # PROBLEM DEFINITION VERSION 1.1:
 
