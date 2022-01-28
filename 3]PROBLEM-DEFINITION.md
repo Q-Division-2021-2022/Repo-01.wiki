@@ -41,8 +41,8 @@
 |2.|The machine has to be Portable.|
 |3.|The machine should be user friendly.|
 |4.|The machine should be Aesthetically pleasing.|
-|7.|The machine should be light weight|
-|8.|The machine should be safer to use|
+|5.|The machine should be light weight|
+|6.|The machine should be safer to use|
 
 # PROBLEM DEFINITION VERSION 1.1:
 
