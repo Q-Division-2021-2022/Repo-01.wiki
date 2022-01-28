@@ -15,13 +15,11 @@
 |11|Should it be user friendly?|Userfriendly|Objective|
 |12|How do you want the machine to look?|Asthetical pleasing|Objective|
 |13|should the machine detect obstacles?|yes|Function|
-|14|Do you want the floor to be cleaned before dispensing rangoli?|yes|Function|
-|15|Do you want the machine to play music while dispensing rangoli?|yes|Function|
-|16|Do you want the bot to move front ?|yes|Function|
-|17|Do you want the bot to move back?|yes|Function| 
-|18|Do you want the bot to move right?|yes|function|
-|19|Do you want the bot to move left|yes|function|
-|20|Should the bot be safer to use?|Yes|Objective|
+|14|Do you want the bot to move front ?|yes|Function|
+|15|Do you want the bot to move back?|yes|Function| 
+|16|Do you want the bot to move right?|yes|function|
+|17|Do you want the bot to move left|yes|function|
+|18|Should the bot be safer to use?|Yes|Objective|
 
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
@@ -70,12 +68,10 @@ Design a semi automatic rangoli bot that is portable, user friendly ,light weigh
 |1|The machine should indicate when Rangoli is over in container
 |2|Machine should indicate when design is completed
 |3|The machine Should detect obstacles
-|4|The machine should clean the floor before dispensing rangoli
-|5|The machine should play music while dispensing rangoli
-|6|The machine should move left
-|7|The machine should move right 
-|8|The machine should move back 
-|9|The machine should move front 
+|4|The machine should move left
+|5|The machine should move right 
+|6|The machine should move back 
+|7|The machine should move front 
   
 # PROBLEM DEFINITION VERSION 1.3 :
 Design a bot to draw a rangoli design for household/commercial purpose .The bot should be semiautomatic, portable , user friendly , light weight, safe to use with aesthetic look and should be able to rangoli design completely.The cost of the rangoli bot should be Rs.3000 and size must be 1ftx1ftx1ft and that of the design must be 1ftx1ft. The machine should have choice of two designs and should be delivered in 3 months. The bot must indicate when the rangoli gets over, should indicate the completion of process and should be able to detect the obstacle. The machine should play music while dispensing rangoli. The machine should be able to move right, left, front and back. 
