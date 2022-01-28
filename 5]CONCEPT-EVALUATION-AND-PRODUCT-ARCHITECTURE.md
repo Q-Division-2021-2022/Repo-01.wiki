@@ -45,8 +45,11 @@
 | |Automatic|Minus|there is no inbuilt mechanism for filling back the rangoli when it gets over|
 |4|Safety|plus|No harmful materials used|
 | |Portability|Minus minus|Bot is heavy to carry|
-| |Use of standard parts|minus|Less number of standard parts are used|
-| |Cost|minus|High cost components are used|
+| |weight|minus|heavy weight|
+| |user friendly|minus|High more electric parts used
+| |asthetic look|minus|conisidderably good |
+| |automatic|minus|not fully automatic|
+
 
 ## 5.2 SELECTED DESIGN:
 (![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpg))
