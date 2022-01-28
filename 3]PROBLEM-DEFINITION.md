@@ -48,21 +48,22 @@
 
 # PROBLEM DEFINITION VERSION 1.1:
 
-Design a semi automatic Rangoli bot that is Portable, user friendly ,light weight, safe to use and Aesthetically pleasing.The bot should be able to do filled rangoli design. 
+Design a semi automatic rangoli bot that is portable, user friendly ,light weight, safe to use and Aesthetically pleasing.The bot should be able to do filled rangoli design. 
 
 # 3.4 IDENTIFYING CONSTRAINTS:
 
  |SL.NO|CONSTRAINTS|
  |-----|-----------|
- |1.|    The budget limit of the machine is 3000
- |2.|     The size of the machine is 1ft*1ft 
- |3.|     The size of the rangoli design is 1ftx1ftx1ft
+ |1.|    The budget limit of the machine is Rs.3000
+ |2.|     The size of the machine is 1ftx1ftx1ft 
+ |3.|     The size of the rangoli design is 1ftx1ft
  |4.|     The delivery time is 3 months 
  |5.|     The machine should have a choice of two designs
 
 
 # PROBLEM DEFINITION VERSION 1.2: 
-Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and that of rangoli design is 1ftx1ftxft .The machine should have a choice of two designs .The machine should be delivered within 3 months
+
+Design a semi automatic rangoli bot that is portable, user friendly ,light weight, safe to use and Aesthetically pleasing.The bot should be able to do filled rangoli design. the rangoli machine should have cost limit upto Rs.3000 have a size of 1ftx1ftx1ft and that of rangoli design is 1ftx1ft. The machine should have a choice of two designs .The machine should be delivered within 3 months
 
 # 3.5 ESTABLISH FUNCTIONS:
             
@@ -71,7 +72,7 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 |1|The machine should indicate when Rangoli is over in container
 |2|Machine should indicate when design is completed
 |3|The machine Should detect obstacles
-|4|The macine should clean the floor before dispensing rangoli
+|4|The machine should clean the floor before dispensing rangoli
 |5|The machine should play music while dispensing rangoli
 |6|The machine should move left
 |7|The machine should move right 
@@ -80,7 +81,7 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 
 # PROBLEM DEFINITION VERSION 1.3:
 
-Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.left . The machine should be able to move to right left back and front.
+Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli left . The machine should be able to move to right left back and front.
   
 # PROBLEM DEFINITION :
 Design a bot to draw a rangoli design for household/commercial purpose .The bot should be semiautomatic, portable , user friendly , light weight, safe to use with aesthetic look . The bot should be able to fill the rangoli design completely . The cost of the rangoli bot should be 3000 and size must be 1ft/1ft/1ft and that of the design must be 1ft/1ft. The machine should have  choice of two designs . The machine should be delivered in 3 months . The bot must indicate when the rangoli gets over, should indicate the completion of process and should be able to detect the obstacle. The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli. The machine should be able to move right left front and back 
