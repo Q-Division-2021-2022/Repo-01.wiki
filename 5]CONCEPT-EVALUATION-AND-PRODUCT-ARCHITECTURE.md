@@ -44,7 +44,7 @@
 | |Aesthetic look |plus| As the design has considerably good aesthetic look|
 | |Automatic|Minus|there is no inbuilt mechanism for filling back the rangoli when it gets over|
 |4|Safety|plus|No harmful materials used|
-| |Portability|Minus|Bot is heavy to carry|
+| |Portability|Minus minus|Bot is heavy to carry|
 | |Use of standard parts|minus|Less number of standard parts are used|
 | |Cost|minus|High cost components are used|
 
