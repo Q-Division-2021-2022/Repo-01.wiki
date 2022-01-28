@@ -22,6 +22,8 @@
 |18|Do you want the bot to move back?|yes|Function| 
 |19|Do you want the bot to move right?|yes|function|
 |20|Do you want the bot to move left|yes|function|
+|21|Should the bot be safer to use?|Yes|Objective|
+
 # 3.2 BASIC SURVEY AND REQUIREMENT:
 
 |SL NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
@@ -42,11 +44,11 @@
 |4.|The machine should be Aesthetically pleasing.|
 |5.|The machine should be able to do filled rangoli design.|
 |6.|The machine should be light weight|
-
+|7.|The machine should be safer to use|
 
 # PROBLEM DEFINITION VERSION 1.1:
 
-Design a semi automatic Rangoli bot that is Portable, user friendly , light weight and Aesthetically pleasing.The bot should be able to do filled rangoli design. 
+Design a semi automatic Rangoli bot that is Portable, user friendly ,light weight, safe to use and Aesthetically pleasing.The bot should be able to do filled rangoli design. 
 
 # 3.4 IDENTIFYING CONSTRAINTS:
 
@@ -81,4 +83,4 @@ Design rangoli machine whose cost limit is Rs.3000 has a size of 1ftx1ft and tha
 Build a Rangoli bot which indicates when rangoli gets over in the container , indicates process completion and should detect obstacle . The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli.left . The machine should be able to move to right left back and front.
   
 # PROBLEM DEFINITION :
-Design a bot to draw a rangoli design for household/commercial purpose .The bot should be semiautomatic, portable , user friendly , light weight with asthetic look . The bot should be able to fill the rangoli design completely . The cost of the rangoli bot should be 3000 and size must be 1ft/1ft/1ft and that of the design must be 1ft/1ft. The machine should have  choice of two designs . The machine should be delivered in 3 months . The bot must indicate when the rangoli gets over,should indicate the completion of process and should be able to detect the obstacle. The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli. The machine should be able to move right left front and back 
+Design a bot to draw a rangoli design for household/commercial purpose .The bot should be semiautomatic, portable , user friendly , light weight, safe to use with aesthetic look . The bot should be able to fill the rangoli design completely . The cost of the rangoli bot should be 3000 and size must be 1ft/1ft/1ft and that of the design must be 1ft/1ft. The machine should have  choice of two designs . The machine should be delivered in 3 months . The bot must indicate when the rangoli gets over, should indicate the completion of process and should be able to detect the obstacle. The machine should clean the floor before dispensing rangoli and should play music while dispensing rangoli. The machine should be able to move right left front and back 
