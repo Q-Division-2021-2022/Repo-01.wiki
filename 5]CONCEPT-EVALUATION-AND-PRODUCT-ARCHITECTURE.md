@@ -40,9 +40,8 @@
 | |Aesthetic look |plus| As the design has considerably good aesthetic look|
 |4|Safety|plus|No harmful materials used|
 | |Portability|Minus|Bot is heavy to carry|
-| |Weight|minus|heavy weight|
-| |Asthetic look|plus|bot is good looking|
-| |User friendly|minus|more electrical parts used|
+| |Use of standard parts|minus|Less number of standard parts are used|
+| |Cost|minus|High cost components are used|
 
 ## 5.2 SELECTED DESIGN:
 (![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/resources/images/design/design-2.jpg))
