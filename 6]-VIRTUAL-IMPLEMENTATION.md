@@ -1,8 +1,6 @@
 ## 3D MODELING:
-
-
-
-
+### WHEELS:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/Wheels.png)
 
 ## CIRCUIT DIAGRAM:
 ![](https://raw.githubusercontent.com/Q-Division-2021-2022/Repo-01/master/circuit-diagram/finalcircuit.png)
