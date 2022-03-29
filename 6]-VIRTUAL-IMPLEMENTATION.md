@@ -29,6 +29,11 @@
 ### ARDUINO:-
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/arduino.png)
 
+### CASING:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/casing.png)
+
+### FINAL-ASSEMBLY:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/final-assembling.png)
 
 ## CIRCUIT DIAGRAM:
 ![](https://raw.githubusercontent.com/Q-Division-2021-2022/Repo-01/master/circuit-diagram/finalcircuit.png)
