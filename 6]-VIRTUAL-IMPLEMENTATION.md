@@ -8,6 +8,8 @@
 ### MOTOR CLAMP:-
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/motor-clamp.png)
 
+### RANGOLI PEN:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/rangoli-pen.png)
 
 ## CIRCUIT DIAGRAM:
 ![](https://raw.githubusercontent.com/Q-Division-2021-2022/Repo-01/master/circuit-diagram/finalcircuit.png)
