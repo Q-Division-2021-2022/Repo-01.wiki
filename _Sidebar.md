@@ -36,6 +36,14 @@ T=362.124/9.8=36.8Kg-cm
 
 Total torque=T*FOS=36.8*1.5=55.2Kg-cm
 
+We are using 4 moto torque by 4=13.8kg-cm(approx)=14kg-cm=3.5rpm
+
+
+BATTERY SIZING
+
+| |sl no|components|operating volta|
+| |-----|----------|---------------|
+
 
 
 
