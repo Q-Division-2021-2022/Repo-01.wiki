@@ -14,17 +14,9 @@
 
 ### MOTOR SIZING BATTERY SIZING:
 
-MOTOR SIZING
 
-Density of pvc= 1.38g/cubic cm
+Total mass calculation
 
-Density of rubber= 1.52g/cubic cm
-
- Volume of container= 35cubic cm
-
-MOTOR SIZING
-
-Density of pvc= 1.38g/cubic cm
 
 MOTOR SIZING
 
