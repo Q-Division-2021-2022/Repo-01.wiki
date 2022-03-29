@@ -42,5 +42,8 @@ We are using 4 moto torque by 4=13.8kg-cm(approx)=14kg-cm=3.5rpm
 ###BATTERY SIZING
 | |sl no|components|operating voltage|maximum cutrent
 |-|-----|----------|-----------------|---------------|
+| |1|2 DC motor|12 v|1300mA|
+| |2|1 aurdino mega|12v|100mA|
+| |3|1 IR s sensor|5v|40mA|
 
 
