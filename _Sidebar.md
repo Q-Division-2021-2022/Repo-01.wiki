@@ -1,4 +1,4 @@
-8.MOTOR SIZING BATTERY SIZING
+###8.MOTOR SIZING BATTERY SIZING
 
 MOTOR SIZING
 
@@ -18,11 +18,11 @@ Mass of batteries=(for 12v)+(for 5v)=0.5+0.045=0.545kg
 
 Total mass of the bot=4.8+1.314+0.36=7.019kg
 
-FORCE COLCULATION
+###FORCE COLCULATION
 
 F=m*g F=7.019*9.8=68.78N
 
-TORQUE CALCULATION
+###TORQUE CALCULATION
 
 T=(F*D)/2
 
@@ -39,7 +39,7 @@ Total torque=T*FOS=36.8*1.5=55.2Kg-cm
 We are using 4 moto torque by 4=13.8kg-cm(approx)=14kg-cm=3.5rpm
 
 
-|BATTERY SIZING|
+###BATTERY SIZING
 | |sl no|components|operating voltage|maximum cutrent
 |-|-----|----------|-----------------|---------------|
 
