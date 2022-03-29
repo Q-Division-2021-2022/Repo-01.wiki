@@ -18,7 +18,16 @@
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/bolt.png)
 
 ### BASE:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/base.png)
 
+### IR SENSOR:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/ir-sensor.png)
+
+### SERVO MOTOR:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/servo.png)
+
+### ARDUINO:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/arduino.png)
 
 
 ## CIRCUIT DIAGRAM:
