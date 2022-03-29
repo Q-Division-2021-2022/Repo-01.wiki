@@ -11,6 +11,16 @@
 ### RANGOLI PEN:-
 ![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/rangoli-pen.png)
 
+### SCREWS:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/screw.png)
+
+### BOLT:-
+![](https://github.com/Q-Division-2021-2022/Repo-01/blob/master/3D-modeling/bolt.png)
+
+### BASE:-
+
+
+
 ## CIRCUIT DIAGRAM:
 ![](https://raw.githubusercontent.com/Q-Division-2021-2022/Repo-01/master/circuit-diagram/finalcircuit.png)
 
