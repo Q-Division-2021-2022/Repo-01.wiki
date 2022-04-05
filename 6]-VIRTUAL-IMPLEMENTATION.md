@@ -41,6 +41,21 @@
 ## FLOWCHART:
 ![](https://raw.githubusercontent.com/Q-Division-2021-2022/Repo-01/master/flowchart/flowchart.png)
 
+# BILL OF MATERIALS:
+|SL NO|PART NAME|MATERIAL WITH WHICH PART IS MADE OF|DESCRIPTION ON ABOUT|QUANTITY REQUIRED|
+|-----|---------|-----------------------------------|--------------------|-----------------|
+|1|Servo motor|-|90 degree|1|
+|2|DC motor|-|60 rpm|2|
+|3|Casing up down|Foam sheet|Length-555mm,Breadth-365mm|1|
+||Casing Right left|Foam sheet|Length-50mm,Breadth-365mm| |
+||Casing front back|Foam sheet|Length-555m,Breadth-50mm| |
+|4|Rangoli pen|plastic| |1|
+|5|Wheels||12mm diameter|4|
+|6|Screws||12mm with 24 bolts|12|
+|7|Screw slots|||4|
+|8|Small screw||12mm diameter with 10 bolts|8|
+|9|Battery||9V|2|
+|10|Arduino Mega|||1|
 
 
 ### MOTOR SIZING BATTERY SIZING:
